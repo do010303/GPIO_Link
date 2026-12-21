@@ -1,0 +1,18 @@
+# ESP-IDF: thư mục build và file cấu hình sinh tự động
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
+dependencies.lock
+
+# Python
+__pycache__/
+*.pyc
+
+# Node (script sinh báo cáo)
+node_modules/
+package-lock.json
+
+# Office: file khoá tạm khi đang mở
+~$*
+.~lock.*

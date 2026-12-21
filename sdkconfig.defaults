@@ -1,0 +1,12 @@
+# CPU chạy 240 MHz: vòng lặp lấy mẫu nhanh hơn -> bitrate cao hơn
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_240=y
+# Tick 1 ms để vTaskDelay(1) = 1 ms (dùng cho backoff)
+CONFIG_FREERTOS_HZ=1000
+# Tx/Rx chạy liên tục khi tải cao, idle task ít được chạy -> tắt kiểm tra idle của Task WDT
+CONFIG_ESP_TASK_WDT_CHECK_IDLE_TASK_CPU0=n
+CONFIG_ESP_TASK_WDT_CHECK_IDLE_TASK_CPU1=n
+# Vùng găng (tắt ngắt) dài nhất ~35 ms, nới watchdog ngắt cho an toàn
+CONFIG_ESP_INT_WDT_TIMEOUT_MS=800
+# Tối ưu tốc độ
+CONFIG_COMPILER_OPTIMIZATION_PERF=y
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
