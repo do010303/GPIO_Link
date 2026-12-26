@@ -1,0 +1,292 @@
+   0.757 [3695 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5439 kbps | ok=3537441 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2397.93 MB, loi=0
+   1.776 [3696 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5450 kbps | ok=3538405 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2398.59 MB, loi=0
+   2.777 [3697 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5439 kbps | ok=3539378 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2399.24 MB, loi=0
+   3.796 [3698 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5447 kbps | ok=3540345 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2399.90 MB, loi=0
+   4.797 [3699 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5439 kbps | ok=3541315 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2400.55 MB, loi=0
+   5.814 [3700 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5443 kbps | ok=3542283 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2401.21 MB, loi=0
+   6.829 [3701 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5464 kbps | ok=3543236 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2401.87 MB, loi=0
+   7.834 [3702 s] UP       | 8000 kbps (thuc 7380) drive=0 | goodput   5437 kbps | ok=3544207 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2402.52 MB, loi=0
+   8.853 [3703 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5453 kbps | ok=3545174 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2403.18 MB, loi=0
+   9.852 [3704 s] UP       | 8000 kbps (thuc 7374) drive=0 | goodput   5450 kbps | ok=3546141 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2403.84 MB, loi=0
+  10.869 [3705 s] UP       | 8000 kbps (thuc 7380) drive=0 | goodput   5448 kbps | ok=3547103 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2404.49 MB, loi=0
+  11.871 [3706 s] UP       | 8000 kbps (thuc 7379) drive=0 | goodput   5437 kbps | ok=3548071 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2405.15 MB, loi=0
+  12.888 [3707 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5448 kbps | ok=3549043 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2405.80 MB, loi=0
+  13.903 [3708 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5437 kbps | ok=3550018 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2406.46 MB, loi=0
+  14.905 [3709 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5444 kbps | ok=3550992 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2407.11 MB, loi=0
+  15.919 [3710 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5445 kbps | ok=3551959 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2407.77 MB, loi=0
+  16.920 [3711 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5446 kbps | ok=3552925 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2408.43 MB, loi=0
+  17.936 [3712 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5435 kbps | ok=3553902 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2409.08 MB, loi=0
+  18.955 [3713 s] UP       | 8000 kbps (thuc 7380) drive=0 | goodput   5449 kbps | ok=3554880 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2409.74 MB, loi=0
+  19.957 [3714 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5452 kbps | ok=3555839 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2410.39 MB, loi=0
+  20.972 [3715 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5457 kbps | ok=3556793 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2411.05 MB, loi=0
+  21.975 [3716 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5440 kbps | ok=3557765 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2411.71 MB, loi=0
+  22.994 [3717 s] UP       | 8000 kbps (thuc 7380) drive=0 | goodput   5447 kbps | ok=3558735 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2412.36 MB, loi=0
+  23.997 [3718 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5445 kbps | ok=3559704 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2413.02 MB, loi=0
+  25.013 [3719 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5435 kbps | ok=3560673 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2413.67 MB, loi=0
+  26.014 [3720 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5457 kbps | ok=3561637 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2414.33 MB, loi=0
+  27.032 [3721 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5442 kbps | ok=3562607 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2414.98 MB, loi=0
+  28.033 [3722 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5454 kbps | ok=3563567 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2415.64 MB, loi=0
+  29.050 [3723 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5457 kbps | ok=3564530 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2416.30 MB, loi=0
+  30.062 [3724 s] UP       | 8000 kbps (thuc 7374) drive=0 | goodput   5439 kbps | ok=3565498 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2416.95 MB, loi=0
+  31.064 [3725 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5463 kbps | ok=3566450 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2417.61 MB, loi=0
+  32.079 [3726 s] UP       | 8000 kbps (thuc 7372) drive=0 | goodput   5447 kbps | ok=3567410 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2418.27 MB, loi=0
+  33.092 [3728 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5444 kbps | ok=3568380 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2418.92 MB, loi=0
+  34.095 [3729 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5449 kbps | ok=3569348 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2419.58 MB, loi=0
+  35.115 [3730 s] UP       | 8000 kbps (thuc 7376) drive=0 | goodput   5443 kbps | ok=3570319 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2420.23 MB, loi=0
+  36.115 [3731 s] UP       | 8000 kbps (thuc 7379) drive=0 | goodput   5442 kbps | ok=3571281 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2420.89 MB, loi=0
+  37.133 [3732 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5442 kbps | ok=3572259 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2421.54 MB, loi=0
+  38.134 [3733 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5450 kbps | ok=3573223 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2422.20 MB, loi=0
+  39.152 [3734 s] UP       | 8000 kbps (thuc 7372) drive=0 | goodput   5436 kbps | ok=3574198 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2422.86 MB, loi=0
+  40.167 [3735 s] UP       | 8000 kbps (thuc 7376) drive=0 | goodput   5451 kbps | ok=3575159 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2423.51 MB, loi=0
+  41.169 [3736 s] UP       | 8000 kbps (thuc 7378) drive=0 | goodput   5454 kbps | ok=3576128 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2424.17 MB, loi=0
+  42.187 [3737 s] UP       | 8000 kbps (thuc 7379) drive=0 | goodput   5450 kbps | ok=3577089 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2424.83 MB, loi=0
+  43.187 [3738 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5445 kbps | ok=3578057 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2425.48 MB, loi=0
+  44.204 [3739 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5442 kbps | ok=3579028 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2426.14 MB, loi=0
+  45.221 [3740 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5446 kbps | ok=3579994 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2426.79 MB, loi=0
+  46.219 [3741 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5446 kbps | ok=3580960 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2427.45 MB, loi=0
+  47.240 [3742 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5452 kbps | ok=3581920 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2428.10 MB, loi=0
+  48.242 [3743 s] UP       | 8000 kbps (thuc 7378) drive=0 | goodput   5443 kbps | ok=3582888 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2428.76 MB, loi=0
+  49.260 [3744 s] UP       | 8000 kbps (thuc 7380) drive=0 | goodput   5451 kbps | ok=3583859 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2429.42 MB, loi=0
+  50.262 [3745 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5438 kbps | ok=3584834 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2430.07 MB, loi=0
+  51.276 [3746 s] UP       | 8000 kbps (thuc 7363) drive=0 | goodput   5438 kbps | ok=3585805 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2430.73 MB, loi=0
+  52.292 [3747 s] UP       | 8000 kbps (thuc 7379) drive=0 | goodput   5441 kbps | ok=3586785 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2431.38 MB, loi=0
+  53.293 [3748 s] UP       | 8000 kbps (thuc 7375) drive=0 | goodput   5452 kbps | ok=3587747 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2432.04 MB, loi=0
+  54.307 [3749 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5439 kbps | ok=3588718 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2432.69 MB, loi=0
+  55.321 [3750 s] UP       | 8000 kbps (thuc 7379) drive=0 | goodput   5450 kbps | ok=3589683 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2433.35 MB, loi=0
+  56.322 [3751 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5454 kbps | ok=3590637 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2434.01 MB, loi=0
+  57.340 [3752 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5452 kbps | ok=3591601 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2434.66 MB, loi=0
+  58.356 [3753 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5441 kbps | ok=3592568 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2435.32 MB, loi=0
+  59.356 [3754 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5452 kbps | ok=3593534 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2435.98 MB, loi=0
+  60.371 [3755 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5452 kbps | ok=3594496 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2436.63 MB, loi=0
+  61.387 [3756 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5447 kbps | ok=3595465 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2437.29 MB, loi=0
+  62.390 [3757 s] UP       | 8000 kbps (thuc 7378) drive=0 | goodput   5452 kbps | ok=3596427 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2437.95 MB, loi=0
+  63.406 [3758 s] UP       | 8000 kbps (thuc 7380) drive=0 | goodput   5453 kbps | ok=3597386 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2438.61 MB, loi=0
+  64.419 [3759 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5451 kbps | ok=3598342 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2439.26 MB, loi=0
+  65.420 [3760 s] UP       | 8000 kbps (thuc 7373) drive=0 | goodput   5447 kbps | ok=3599306 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2439.92 MB, loi=0
+  66.438 [3761 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5444 kbps | ok=3600283 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2440.58 MB, loi=0
+  67.453 [3762 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5454 kbps | ok=3601241 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2441.23 MB, loi=0
+  68.453 [3763 s] UP       | 8000 kbps (thuc 7375) drive=0 | goodput   5451 kbps | ok=3602206 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2441.89 MB, loi=0
+  69.468 [3764 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5441 kbps | ok=3603172 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2442.54 MB, loi=0
+  70.482 [3765 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5439 kbps | ok=3604151 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2443.20 MB, loi=0
+  71.485 [3766 s] UP       | 8000 kbps (thuc 7377) drive=0 | goodput   5430 kbps | ok=3605129 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2443.85 MB, loi=0
+  72.503 [3767 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5456 kbps | ok=3606093 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2444.51 MB, loi=0
+  73.506 [3768 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5437 kbps | ok=3607069 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2445.16 MB, loi=0
+  74.524 [3769 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5442 kbps | ok=3608041 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2445.82 MB, loi=0
+  75.525 [3770 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5437 kbps | ok=3609016 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2446.47 MB, loi=0
+  76.543 [3771 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5445 kbps | ok=3609991 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2447.13 MB, loi=0
+  77.547 [3772 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5442 kbps | ok=3610963 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2447.79 MB, loi=0
+  78.566 [3773 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5441 kbps | ok=3611932 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2448.44 MB, loi=0
+  79.566 [3774 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5447 kbps | ok=3612903 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2449.10 MB, loi=0
+  80.580 [3775 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5445 kbps | ok=3613867 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2449.75 MB, loi=0
+  81.596 [3776 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5448 kbps | ok=3614832 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2450.41 MB, loi=0
+  82.596 [3777 s] UP       | 8000 kbps (thuc 7380) drive=0 | goodput   5444 kbps | ok=3615803 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2451.06 MB, loi=0
+  83.613 [3778 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5444 kbps | ok=3616770 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2451.72 MB, loi=0
+  84.612 [3779 s] UP       | 8000 kbps (thuc 7372) drive=0 | goodput   5449 kbps | ok=3617737 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2452.38 MB, loi=0
+  85.628 [3780 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5442 kbps | ok=3618700 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2453.03 MB, loi=0
+  86.641 [3781 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5444 kbps | ok=3619673 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2453.69 MB, loi=0
+  87.644 [3782 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5438 kbps | ok=3620651 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2454.34 MB, loi=0
+  88.662 [3783 s] UP       | 8000 kbps (thuc 7378) drive=0 | goodput   5448 kbps | ok=3621615 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2455.00 MB, loi=0
+  89.678 [3784 s] UP       | 8000 kbps (thuc 7380) drive=0 | goodput   5452 kbps | ok=3622584 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2455.65 MB, loi=0
+  90.677 [3785 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5439 kbps | ok=3623553 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2456.31 MB, loi=0
+  91.691 [3786 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5458 kbps | ok=3624509 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2456.97 MB, loi=0
+  92.694 [3787 s] UP       | 8000 kbps (thuc 7379) drive=0 | goodput   5440 kbps | ok=3625477 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2457.62 MB, loi=0
+  93.709 [3788 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5459 kbps | ok=3626436 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2458.28 MB, loi=0
+  94.723 [3789 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5441 kbps | ok=3627404 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2458.93 MB, loi=0
+  95.739 [3790 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5438 kbps | ok=3628388 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2459.59 MB, loi=0
+  96.739 [3791 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5445 kbps | ok=3629352 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2460.25 MB, loi=0
+  97.758 [3792 s] UP       | 8000 kbps (thuc 7379) drive=0 | goodput   5441 kbps | ok=3630323 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2460.90 MB, loi=0
+  98.760 [3793 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5454 kbps | ok=3631287 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2461.56 MB, loi=0
+  99.777 [3794 s] UP       | 8000 kbps (thuc 7374) drive=0 | goodput   5439 kbps | ok=3632260 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2462.22 MB, loi=0
+ 100.791 [3795 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5444 kbps | ok=3633236 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2462.87 MB, loi=0
+ 101.794 [3796 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5445 kbps | ok=3634204 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2463.53 MB, loi=0
+ 102.813 [3797 s] UP       | 8000 kbps (thuc 7357) drive=0 | goodput   5437 kbps | ok=3635179 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2464.18 MB, loi=0
+ 103.813 [3798 s] UP       | 8000 kbps (thuc 7380) drive=0 | goodput   5452 kbps | ok=3636147 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2464.84 MB, loi=0
+ 104.831 [3799 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5445 kbps | ok=3637115 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2465.50 MB, loi=0
+ 105.848 [3800 s] UP       | 8000 kbps (thuc 7377) drive=0 | goodput   5448 kbps | ok=3638084 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2466.15 MB, loi=0
+ 106.851 [3801 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5439 kbps | ok=3639058 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2466.81 MB, loi=0
+ 107.870 [3802 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5433 kbps | ok=3640032 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2467.46 MB, loi=0
+ 108.873 [3803 s] UP       | 8000 kbps (thuc 7380) drive=0 | goodput   5450 kbps | ok=3641005 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2468.12 MB, loi=0
+ 109.890 [3804 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5441 kbps | ok=3641977 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2468.77 MB, loi=0
+ 110.892 [3805 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5444 kbps | ok=3642948 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2469.43 MB, loi=0
+ 111.909 [3806 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5457 kbps | ok=3643900 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2470.09 MB, loi=0
+ 112.911 [3807 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5442 kbps | ok=3644873 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2470.74 MB, loi=0
+ 113.930 [3808 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5441 kbps | ok=3645835 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2471.40 MB, loi=0
+ 114.930 [3809 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5463 kbps | ok=3646789 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2472.06 MB, loi=0
+ 115.945 [3810 s] UP       | 8000 kbps (thuc 7349) drive=0 | goodput   5450 kbps | ok=3647757 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2472.71 MB, loi=0
+ 116.962 [3811 s] UP       | 8000 kbps (thuc 7380) drive=0 | goodput   5442 kbps | ok=3648728 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2473.37 MB, loi=0
+ 117.963 [3812 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5442 kbps | ok=3649700 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2474.02 MB, loi=0
+ 118.978 [3813 s] UP       | 8000 kbps (thuc 7377) drive=0 | goodput   5441 kbps | ok=3650677 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2474.68 MB, loi=0
+ 119.994 [3814 s] UP       | 8000 kbps (thuc 7379) drive=0 | goodput   5439 kbps | ok=3651651 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2475.33 MB, loi=0
+ 120.994 [3815 s] UP       | 8000 kbps (thuc 7311) drive=0 | goodput   5439 kbps | ok=3652617 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2475.99 MB, loi=0
+ 122.008 [3816 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5457 kbps | ok=3653577 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2476.65 MB, loi=0
+ 123.025 [3817 s] UP       | 8000 kbps (thuc 7378) drive=0 | goodput   5436 kbps | ok=3654561 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2477.30 MB, loi=0
+ 124.030 [3818 s] UP       | 8000 kbps (thuc 7376) drive=0 | goodput   5439 kbps | ok=3655535 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2477.96 MB, loi=0
+ 125.046 [3819 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5440 kbps | ok=3656502 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2478.61 MB, loi=0
+ 126.050 [3820 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5455 kbps | ok=3657462 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2479.27 MB, loi=0
+ 127.055 [3821 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5453 kbps | ok=3658418 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2479.92 MB, loi=0
+ 128.071 [3822 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5442 kbps | ok=3659390 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2480.58 MB, loi=0
+ 129.086 [3823 s] UP       | 8000 kbps (thuc 7376) drive=0 | goodput   5437 kbps | ok=3660364 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2481.23 MB, loi=0
+ 130.088 [3825 s] UP       | 8000 kbps (thuc 7380) drive=0 | goodput   5451 kbps | ok=3661325 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2481.89 MB, loi=0
+ 131.108 [3826 s] UP       | 8000 kbps (thuc 7375) drive=0 | goodput   5441 kbps | ok=3662302 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2482.55 MB, loi=0
+ 132.115 [3827 s] UP       | 8000 kbps (thuc 7371) drive=0 | goodput   5437 kbps | ok=3663276 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2483.20 MB, loi=0
+ 133.118 [3828 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5456 kbps | ok=3664239 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2483.86 MB, loi=0
+ 134.137 [3829 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5441 kbps | ok=3665201 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2484.51 MB, loi=0
+ 135.150 [3830 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5446 kbps | ok=3666174 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2485.17 MB, loi=0
+ 136.148 [3831 s] UP       | 8000 kbps (thuc 7377) drive=0 | goodput   5446 kbps | ok=3667150 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2485.83 MB, loi=0
+ 137.164 [3832 s] UP       | 8000 kbps (thuc 7378) drive=0 | goodput   5448 kbps | ok=3668116 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2486.48 MB, loi=0
+ 138.182 [3833 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5443 kbps | ok=3669086 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2487.14 MB, loi=0
+ 139.181 [3834 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5458 kbps | ok=3670036 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2487.80 MB, loi=0
+ 140.198 [3835 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5444 kbps | ok=3671011 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2488.45 MB, loi=0
+ 141.211 [3836 s] UP       | 8000 kbps (thuc 7380) drive=0 | goodput   5440 kbps | ok=3671977 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2489.11 MB, loi=0
+ 142.213 [3837 s] UP       | 8000 kbps (thuc 7378) drive=0 | goodput   5450 kbps | ok=3672951 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2489.76 MB, loi=0
+ 143.228 [3838 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5436 kbps | ok=3673926 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2490.42 MB, loi=0
+ 144.243 [3839 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5448 kbps | ok=3674892 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2491.08 MB, loi=0
+ 145.244 [3840 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5453 kbps | ok=3675851 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2491.73 MB, loi=0
+ 146.259 [3841 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5454 kbps | ok=3676815 retry=21 (nack 13, timeout 4) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2492.39 MB, loi=0
+ 146.946 W (3841970) link: Loi lien tiep -> ha toc do xuong 7000 kbps
+ 146.946 W (3841974) link: Loi lien tiep -> ha toc do xuong 6000 kbps
+ 146.946 W (3841978) link: Loi lien tiep -> ha toc do xuong 5000 kbps
+ 146.946 W (3841983) link: Loi lien tiep -> ha toc do xuong 4500 kbps
+ 146.946 W (3841989) link: Loi lien tiep -> ha toc do xuong 4000 kbps
+ 146.946 W (3841994) link: Loi lien tiep -> ha toc do xuong 3500 kbps
+ 146.946 W (3842001) link: Loi lien tiep -> ha toc do xuong 3000 kbps
+ 146.946 W (3842008) link: Loi lien tiep -> ha toc do xuong 2500 kbps
+ 146.946 W (3842016) link: Loi lien tiep -> ha toc do xuong 2000 kbps
+ 146.946 W (3842026) link: Loi lien tiep -> ha toc do xuong 1500 kbps
+ 146.946 W (3842039) link: Loi lien tiep -> ha toc do xuong 1000 kbps
+ 146.946 W (3842057) link: Loi lien tiep -> ha toc do xuong 500 kbps
+ 146.946 W (3842092) link: Loi lien tiep -> ha toc do xuong 250 kbps
+ 147.260 W (3842364) link: Mat ket noi (8 lan loi o toc do thap nhat) -> LINK_DOWN
+ 147.260 [3842 s] DOWN     |  250 kbps (thuc  249) drive=0 | goodput   3075 kbps | ok=3677356 retry=55 (nack 13, timeout 38) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2492.76 MB, loi=0
+ 148.278 [3843 s] DOWN     |  250 kbps (thuc  249) drive=2 | goodput      0 kbps | ok=3677356 retry=55 (nack 13, timeout 38) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2492.76 MB, loi=0
+ 149.290 [3844 s] DOWN     |  250 kbps (thuc  249) drive=2 | goodput      0 kbps | ok=3677356 retry=55 (nack 13, timeout 38) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2492.76 MB, loi=0
+ 150.289 [3845 s] DOWN     |  250 kbps (thuc  249) drive=2 | goodput      0 kbps | ok=3677356 retry=55 (nack 13, timeout 38) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2492.76 MB, loi=0
+ 151.305 [3846 s] DOWN     |  250 kbps (thuc  249) drive=2 | goodput      0 kbps | ok=3677356 retry=55 (nack 13, timeout 38) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2492.76 MB, loi=0
+ 152.309 [3847 s] DOWN     |  250 kbps (thuc  249) drive=2 | goodput      0 kbps | ok=3677356 retry=55 (nack 13, timeout 38) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2492.76 MB, loi=0
+ 153.324 [3848 s] DOWN     |  250 kbps (thuc  249) drive=2 | goodput      0 kbps | ok=3677356 retry=55 (nack 13, timeout 38) busy=0 | rx: crc=17 cut=1 dup=1 | verify 2492.76 MB, loi=0
+ 153.871 I (3849030) link: PING co tra loi -> ket noi phuc hoi, huan luyen lai
+ 154.042 I (3849168) link: DIAG drive=0 rate=250 k=7 res=4 | rx crc=17 trunc=2 spur=101
+ 154.042 I (3849168) link:   drive 0: toi da -1 kbps
+ 154.042 I (3849185) link: DIAG drive=1 rate=250 k=0 res=4 | rx crc=17 trunc=2 spur=134
+ 154.042 I (3849186) link:   drive 1: toi da -1 kbps
+ 154.401 I (3849553) link:   drive 2: toi da 8000 kbps
+ 154.807 I (3849920) link:   drive 3: toi da 8000 kbps
+ 154.807 I (3849920) link: Huan luyen xong: drive=2, toi da 8000 kbps -> chon 7000 kbps
+ 154.807 [3849 s] UP       | 7000 kbps (thuc 7057) drive=2 | goodput     39 kbps | ok=3677372 retry=55 (nack 13, timeout 38) busy=0 | rx: crc=17 cut=2 dup=1 | verify 2492.76 MB, loi=514
+ 155.823 [3850 s] UP       | 8000 kbps (thuc 7378) drive=2 | goodput   5445 kbps | ok=3678322 retry=55 (nack 13, timeout 38) busy=0 | rx: crc=17 cut=2 dup=1 | verify 2493.42 MB, loi=514
+ 156.823 [3851 s] UP       | 8000 kbps (thuc 7382) drive=2 | goodput   5438 kbps | ok=3679292 retry=55 (nack 13, timeout 38) busy=0 | rx: crc=17 cut=2 dup=1 | verify 2494.08 MB, loi=514
+ 157.845 [3852 s] UP       | 8000 kbps (thuc 7381) drive=2 | goodput   5440 kbps | ok=3680272 retry=55 (nack 13, timeout 38) busy=0 | rx: crc=17 cut=2 dup=1 | verify 2494.73 MB, loi=514
+ 158.847 [3853 s] UP       | 8000 kbps (thuc 7383) drive=2 | goodput   5433 kbps | ok=3681246 retry=55 (nack 13, timeout 38) busy=0 | rx: crc=17 cut=2 dup=1 | verify 2495.39 MB, loi=514
+ 159.866 [3854 s] UP       | 8000 kbps (thuc 7382) drive=2 | goodput   5451 kbps | ok=3682208 retry=55 (nack 13, timeout 38) busy=0 | rx: crc=17 cut=2 dup=1 | verify 2496.04 MB, loi=514
+ 160.867 [3855 s] UP       | 8000 kbps (thuc 7382) drive=2 | goodput   5436 kbps | ok=3683184 retry=55 (nack 13, timeout 38) busy=0 | rx: crc=17 cut=2 dup=1 | verify 2496.70 MB, loi=514
+ 162.057 [3856 s] UP       | 8000 kbps (thuc 7381) drive=2 | goodput   5447 kbps | ok=3684149 retry=55 (nack 13, timeout 38) busy=0 | rx: crc=17 cut=2 dup=1 | verify 2497.36 MB, loi=514
+ 162.057 W (3857090) link: Loi lien tiep -> ha toc do xuong 7000 kbps
+ 162.057 W (3857093) link: Loi lien tiep -> ha toc do xuong 6000 kbps
+ 162.057 W (3857098) link: Loi lien tiep -> ha toc do xuong 5000 kbps
+ 162.057 W (3857103) link: Loi lien tiep -> ha toc do xuong 4500 kbps
+ 162.057 W (3857108) link: Loi lien tiep -> ha toc do xuong 4000 kbps
+ 162.057 W (3857114) link: Loi lien tiep -> ha toc do xuong 3500 kbps
+ 162.057 W (3857120) link: Loi lien tiep -> ha toc do xuong 3000 kbps
+ 162.057 W (3857127) link: Loi lien tiep -> ha toc do xuong 2500 kbps
+ 162.057 W (3857135) link: Loi lien tiep -> ha toc do xuong 2000 kbps
+ 162.057 W (3857145) link: Loi lien tiep -> ha toc do xuong 1500 kbps
+ 162.057 W (3857158) link: Loi lien tiep -> ha toc do xuong 1000 kbps
+ 162.057 W (3857176) link: Loi lien tiep -> ha toc do xuong 500 kbps
+ 162.057 W (3857211) link: Loi lien tiep -> ha toc do xuong 250 kbps
+ 162.338 W (3857484) link: Mat ket noi (8 lan loi o toc do thap nhat) -> LINK_DOWN
+ 162.901 [3857 s] DOWN     |  250 kbps (thuc  249) drive=2 | goodput    308 kbps | ok=3684203 retry=89 (nack 14, timeout 70) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2497.39 MB, loi=514
+ 163.898 [3858 s] DOWN     |  250 kbps (thuc  249) drive=2 | goodput      0 kbps | ok=3684203 retry=89 (nack 14, timeout 70) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2497.39 MB, loi=514
+ 164.914 [3859 s] DOWN     |  250 kbps (thuc  249) drive=2 | goodput      0 kbps | ok=3684203 retry=89 (nack 14, timeout 70) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2497.39 MB, loi=514
+ 165.931 [3860 s] DOWN     |  250 kbps (thuc  249) drive=2 | goodput      0 kbps | ok=3684203 retry=89 (nack 14, timeout 70) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2497.39 MB, loi=514
+ 166.930 [3861 s] DOWN     |  250 kbps (thuc  249) drive=2 | goodput      0 kbps | ok=3684203 retry=89 (nack 14, timeout 70) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2497.39 MB, loi=514
+ 167.946 [3862 s] DOWN     |  250 kbps (thuc  249) drive=2 | goodput      0 kbps | ok=3684203 retry=89 (nack 14, timeout 70) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2497.39 MB, loi=514
+ 168.961 [3863 s] DOWN     |  250 kbps (thuc  249) drive=2 | goodput      0 kbps | ok=3684203 retry=89 (nack 14, timeout 70) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2497.39 MB, loi=514
+ 169.960 [3864 s] DOWN     |  250 kbps (thuc  249) drive=2 | goodput      0 kbps | ok=3684203 retry=89 (nack 14, timeout 70) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2497.39 MB, loi=514
+ 170.979 [3865 s] DOWN     |  250 kbps (thuc  249) drive=2 | goodput      0 kbps | ok=3684203 retry=89 (nack 14, timeout 70) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2497.39 MB, loi=514
+ 171.979 [3866 s] DOWN     |  250 kbps (thuc  249) drive=2 | goodput      0 kbps | ok=3684203 retry=89 (nack 14, timeout 70) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2497.39 MB, loi=514
+ 172.931 I (3868088) link: PING co tra loi -> ket noi phuc hoi, huan luyen lai
+ 173.305 I (3868456) link:   drive 0: toi da 8000 kbps
+ 173.666 I (3868823) link:   drive 1: toi da 8000 kbps
+ 174.040 I (3869191) link:   drive 2: toi da 8000 kbps
+ 174.447 I (3869558) link:   drive 3: toi da 8000 kbps
+ 174.447 I (3869558) link: Huan luyen xong: drive=0, toi da 8000 kbps -> chon 7000 kbps
+ 174.447 [3869 s] UP       | 7000 kbps (thuc 7046) drive=0 | goodput     23 kbps | ok=3684220 retry=89 (nack 14, timeout 70) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2497.40 MB, loi=1030
+ 175.463 [3870 s] UP       | 8000 kbps (thuc 7363) drive=0 | goodput   5452 kbps | ok=3685181 retry=89 (nack 14, timeout 70) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2498.06 MB, loi=1030
+ 176.466 [3871 s] UP       | 8000 kbps (thuc 7380) drive=0 | goodput   5446 kbps | ok=3686138 retry=89 (nack 14, timeout 70) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2498.71 MB, loi=1030
+ 177.482 [3872 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5440 kbps | ok=3687102 retry=89 (nack 14, timeout 70) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2499.37 MB, loi=1030
+ 178.485 [3873 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5444 kbps | ok=3688063 retry=89 (nack 14, timeout 70) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2500.02 MB, loi=1030
+ 179.502 [3874 s] UP       | 8000 kbps (thuc 7376) drive=0 | goodput   5443 kbps | ok=3689032 retry=89 (nack 14, timeout 70) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2500.68 MB, loi=1030
+ 180.502 [3875 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5432 kbps | ok=3690008 retry=89 (nack 14, timeout 70) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2501.34 MB, loi=1030
+ 181.517 [3876 s] UP       | 8000 kbps (thuc 7378) drive=0 | goodput   5445 kbps | ok=3690974 retry=89 (nack 14, timeout 70) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2501.99 MB, loi=1030
+ 182.535 [3877 s] UP       | 8000 kbps (thuc 7380) drive=0 | goodput   5449 kbps | ok=3691930 retry=89 (nack 14, timeout 70) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2502.65 MB, loi=1030
+ 183.537 [3878 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5445 kbps | ok=3692894 retry=89 (nack 14, timeout 70) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2503.30 MB, loi=1030
+ 184.546 [3879 s] UP       | 8000 kbps (thuc 7374) drive=0 | goodput   5431 kbps | ok=3693871 retry=89 (nack 14, timeout 70) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2503.96 MB, loi=1030
+ 185.563 [3880 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5450 kbps | ok=3694832 retry=89 (nack 14, timeout 70) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2504.62 MB, loi=1030
+ 186.579 [3881 s] UP       | 8000 kbps (thuc 7376) drive=0 | goodput   5441 kbps | ok=3695806 retry=89 (nack 14, timeout 70) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2505.27 MB, loi=1030
+ 187.580 [3882 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5435 kbps | ok=3696777 retry=89 (nack 14, timeout 70) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2505.93 MB, loi=1030
+ 188.548 W (3883576) link: Loi lien tiep -> ha toc do xuong 7000 kbps
+ 188.548 W (3883580) link: Loi lien tiep -> ha toc do xuong 6000 kbps
+ 188.548 W (3883584) link: Loi lien tiep -> ha toc do xuong 5000 kbps
+ 188.548 W (3883589) link: Loi lien tiep -> ha toc do xuong 4500 kbps
+ 188.548 W (3883594) link: Loi lien tiep -> ha toc do xuong 4000 kbps
+ 188.548 W (3883600) link: Loi lien tiep -> ha toc do xuong 3500 kbps
+ 188.548 W (3883607) link: Loi lien tiep -> ha toc do xuong 3000 kbps
+ 188.548 W (3883614) link: Loi lien tiep -> ha toc do xuong 2500 kbps
+ 188.548 W (3883622) link: Loi lien tiep -> ha toc do xuong 2000 kbps
+ 188.548 W (3883632) link: Loi lien tiep -> ha toc do xuong 1500 kbps
+ 188.548 W (3883645) link: Loi lien tiep -> ha toc do xuong 1000 kbps
+ 188.548 W (3883663) link: Loi lien tiep -> ha toc do xuong 500 kbps
+ 188.548 W (3883698) link: Loi lien tiep -> ha toc do xuong 250 kbps
+ 188.844 W (3883970) link: Mat ket noi (8 lan loi o toc do thap nhat) -> LINK_DOWN
+ 188.844 [3883 s] DOWN     |  250 kbps (thuc  249) drive=0 | goodput   3702 kbps | ok=3697596 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2506.48 MB, loi=1030
+ 189.846 [3884 s] DOWN     |  250 kbps (thuc  249) drive=2 | goodput      0 kbps | ok=3697596 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2506.48 MB, loi=1030
+ 190.864 [3885 s] DOWN     |  250 kbps (thuc  249) drive=2 | goodput      0 kbps | ok=3697596 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2506.48 MB, loi=1030
+ 191.865 [3886 s] DOWN     |  250 kbps (thuc  249) drive=2 | goodput      0 kbps | ok=3697596 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2506.48 MB, loi=1030
+ 192.884 [3887 s] DOWN     |  250 kbps (thuc  249) drive=2 | goodput      0 kbps | ok=3697596 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2506.48 MB, loi=1030
+ 193.886 [3888 s] DOWN     |  250 kbps (thuc  249) drive=2 | goodput      0 kbps | ok=3697596 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2506.48 MB, loi=1030
+ 194.905 [3889 s] DOWN     |  250 kbps (thuc  249) drive=2 | goodput      0 kbps | ok=3697596 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2506.48 MB, loi=1030
+ 195.904 [3890 s] DOWN     |  250 kbps (thuc  249) drive=2 | goodput      0 kbps | ok=3697596 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2506.48 MB, loi=1030
+ 196.496 I (3891645) link: PING co tra loi -> ket noi phuc hoi, huan luyen lai
+ 196.855 I (3892013) link:   drive 0: toi da 8000 kbps
+ 197.230 I (3892380) link:   drive 1: toi da 8000 kbps
+ 197.588 I (3892748) link:   drive 2: toi da 8000 kbps
+ 197.995 I (3893115) link:   drive 3: toi da 8000 kbps
+ 197.995 I (3893115) link: Huan luyen xong: drive=0, toi da 8000 kbps -> chon 7000 kbps
+ 197.995 [3892 s] UP       | 7000 kbps (thuc 7054) drive=0 | goodput     27 kbps | ok=3697613 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2506.48 MB, loi=1543
+ 199.010 [3893 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5441 kbps | ok=3698572 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2507.14 MB, loi=1543
+ 200.025 [3894 s] UP       | 8000 kbps (thuc 7365) drive=0 | goodput   5448 kbps | ok=3699534 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2507.80 MB, loi=1543
+ 201.040 [3895 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5443 kbps | ok=3700501 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2508.45 MB, loi=1543
+ 202.051 [3896 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5437 kbps | ok=3701465 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2509.11 MB, loi=1543
+ 203.055 [3897 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5456 kbps | ok=3702418 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2509.77 MB, loi=1543
+ 204.074 [3898 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5439 kbps | ok=3703386 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2510.42 MB, loi=1543
+ 205.089 [3899 s] UP       | 8000 kbps (thuc 7380) drive=0 | goodput   5448 kbps | ok=3704345 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2511.08 MB, loi=1543
+ 206.091 [3901 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5446 kbps | ok=3705303 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2511.74 MB, loi=1543
+ 207.105 [3902 s] UP       | 8000 kbps (thuc 7313) drive=0 | goodput   5439 kbps | ok=3706272 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2512.39 MB, loi=1543
+ 208.120 [3903 s] UP       | 8000 kbps (thuc 7380) drive=0 | goodput   5436 kbps | ok=3707246 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2513.05 MB, loi=1543
+ 209.135 [3904 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5424 kbps | ok=3708226 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2513.70 MB, loi=1543
+ 210.135 [3905 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5445 kbps | ok=3709187 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2514.36 MB, loi=1543
+ 211.158 [3906 s] UP       | 8000 kbps (thuc 7356) drive=0 | goodput   5443 kbps | ok=3710148 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2515.02 MB, loi=1543
+ 212.161 [3907 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5455 kbps | ok=3711103 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2515.67 MB, loi=1543
+ 213.181 [3908 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5445 kbps | ok=3712064 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2516.33 MB, loi=1543
+ 214.185 [3909 s] UP       | 8000 kbps (thuc 7380) drive=0 | goodput   5423 kbps | ok=3713037 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2516.98 MB, loi=1543
+ 215.203 [3910 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5445 kbps | ok=3714002 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2517.64 MB, loi=1543
+ 216.206 [3911 s] UP       | 8000 kbps (thuc 7353) drive=0 | goodput   5444 kbps | ok=3714970 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2518.30 MB, loi=1543
+ 217.211 [3912 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5432 kbps | ok=3715952 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2518.95 MB, loi=1543
+ 218.232 [3913 s] UP       | 8000 kbps (thuc 7376) drive=0 | goodput   5444 kbps | ok=3716915 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2519.61 MB, loi=1543
+ 219.247 [3914 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5444 kbps | ok=3717878 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2520.26 MB, loi=1543
+ 220.245 [3915 s] UP       | 8000 kbps (thuc 7347) drive=0 | goodput   5443 kbps | ok=3718844 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2520.92 MB, loi=1543
+ 221.262 [3916 s] UP       | 8000 kbps (thuc 7379) drive=0 | goodput   5439 kbps | ok=3719810 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2521.57 MB, loi=1543
+ 222.279 [3917 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5445 kbps | ok=3720767 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2522.23 MB, loi=1543
+ 223.280 [3918 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5433 kbps | ok=3721738 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2522.89 MB, loi=1543
+ 224.297 [3919 s] UP       | 8000 kbps (thuc 7379) drive=0 | goodput   5438 kbps | ok=3722713 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2523.54 MB, loi=1543
+ 225.312 [3920 s] UP       | 8000 kbps (thuc 7356) drive=0 | goodput   5436 kbps | ok=3723679 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2524.20 MB, loi=1543
+ 226.316 [3921 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5437 kbps | ok=3724650 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2524.85 MB, loi=1543
+ 227.334 [3922 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5433 kbps | ok=3725627 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2525.51 MB, loi=1543
+ 228.339 [3923 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5449 kbps | ok=3726583 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2526.17 MB, loi=1543
+ 229.357 [3924 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5444 kbps | ok=3727545 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2526.82 MB, loi=1543
+ 230.361 [3925 s] UP       | 8000 kbps (thuc 7363) drive=0 | goodput   5447 kbps | ok=3728509 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2527.48 MB, loi=1543
+ 231.377 [3926 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5430 kbps | ok=3729484 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2528.13 MB, loi=1543
+ 232.395 [3927 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5450 kbps | ok=3730439 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2528.79 MB, loi=1543
+ 233.397 [3928 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5433 kbps | ok=3731409 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2529.45 MB, loi=1543
+ 234.414 [3929 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5449 kbps | ok=3732371 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2530.10 MB, loi=1543
+ 235.428 [3930 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5445 kbps | ok=3733331 retry=123 (nack 14, timeout 104) busy=0 | rx: crc=20 cut=2 dup=1 | verify 2530.76 MB, loi=1543

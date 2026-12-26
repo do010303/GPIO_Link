@@ -1,0 +1,4 @@
+# Riêng cho board ESP32-S3 N16R8 (tự nạp khi target là esp32s3)
+CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y
+# IDF v6 mặc định để FreeRTOS trong flash; đưa về IRAM để Rx thức dậy kịp trong T_WAKE
+CONFIG_FREERTOS_IN_IRAM=y

@@ -1,0 +1,314 @@
+�
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0xa (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x14f0
+load:0x403c8700,len:0xde4
+load:0x403cb700,len:0x2f58
+entry 0x403c8904
+I (24) boot: ESP-IDF v6.1 2nd stage bootloader
+I (25) boot: compile time Dec 24 2026 14:46:04
+I (25) boot: Multicore bootloader
+I (25) boot: chip revision: v0.2
+I (27) boot: efuse block revision: v1.3
+I (31) boot.esp32s3: Boot SPI Speed : 80MHz
+I (35) boot.esp32s3: SPI Mode       : DIO
+I (39) boot.esp32s3: SPI Flash Size : 16MB
+I (43) boot: Enabling RNG early entropy source...
+I (47) boot: Partition Table:
+I (50) boot: ## Label            Usage          Type ST Offset   Length
+I (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (69) boot:  2 factory          factory app      00 00 00010000 00100000
+I (76) boot: End of partition table
+I (79) esp_image: segment 0: paddr=00010020 vaddr=3c010020 size=08858h ( 34904) map
+I (93) esp_image: segment 1: paddr=00018880 vaddr=3fc91900 size=02e4ch ( 11852) load
+I (96) esp_image: segment 2: paddr=0001b6d4 vaddr=40374000 size=04944h ( 18756) load
+I (105) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=0f28ch ( 62092) map
+I (120) esp_image: segment 4: paddr=0002f2b4 vaddr=40378944 size=08f70h ( 36720) load
+I (129) esp_image: segment 5: paddr=0003822c vaddr=50000000 size=00024h (    36) load
+I (135) boot: Loaded app from partition at offset 0x10000
+I (135) boot: Disabling RNG early entropy source...
+I (146) cpu_start: Multicore app
+I (155) cpu_start: GPIO 44 and 43 are used as console UART I/O pins
+I (156) cpu_start: Pro cpu start user code
+I (156) cpu_start: cpu freq: 240000000 Hz
+I (157) app_init: Application information:
+I (161) app_init: Project name:     gpio_link
+I (165) app_init: App version:      acb14b1-dirty
+I (170) app_init: Compile time:     Dec 24 2026 14:45:20
+I (175) app_init: ELF file SHA256:  3b9ba3f06...
+I (179) app_init: ESP-IDF:          v6.1
+I (183) efuse_init: Min chip rev:     v0.0
+I (187) efuse_init: Max chip rev:     v0.99 
+I (191) efuse_init: Chip rev:         v0.2
+I (195) heap_init: Initializing. RAM available for dynamic allocation:
+I (201) heap_init: At 3FC969E0 len 00052D30 (331 KiB): RAM
+I (206) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (211) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+I (216) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM
+I (222) spi_flash: detected chip: boya
+I (225) spi_flash: flash io: dio
+I (228) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (234) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (241) main_task: Started on CPU0
+I (244) main_task: Calling app_main()
+
+=== GPIO 2-wire link | CLK: GPIO4 -> GPIO6 | DAT: GPIO5 <-> GPIO7 | co day ===
+Truy cap chan: Dedicated GPIO | vong lay mau Rx: rut gon
+Bang toc do (kbps): 250 500 1000 1500 2000 2500 3000 3500 4000 4500 5000 6000 7000 8000
+Giu nut BOOT de gia lap dut day.
+Hieu chuan: doc GPIO_IN = 27.1 chu ky (113 ns), ghi GPIO_OUT = 15.0 chu ky (63 ns) @ 240 MHz
+Hieu chuan: doc Dedicated GPIO = 11.1 chu ky (46 ns), da gom ca vong lap do
+CSV,t_s,state,rate_kbps,actual_kbps,drive,goodput_kbps,frames_ok,retries,nack,noresp,busy,rate_down,rate_up,link_down,verified_bytes,errors
+I (297) main_task: Returned from app_main()
+I (853) link:   drive 0: toi da 8000 kbps
+I (1220) link:   drive 1: toi da 8000 kbps
+I (1587) link:   drive 2: toi da 8000 kbps
+I (1955) link:   drive 3: toi da 8000 kbps
+I (1955) link: Huan luyen xong: drive=0, toi da 8000 kbps -> chon 7000 kbps
+[   1 s] UP       | 7000 kbps (thuc 7382) drive=0 | goodput      0 kbps | ok=0 retry=0 (nack 0, timeout 0) busy=0 | rx: crc=0 cut=0 dup=0 | verify 0.00 MB, loi=0
+CSV,1,UP,7000,7382,0,0,0,0,0,0,0,0,0,0,0,0
+[   2 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5342 kbps | ok=948 retry=0 (nack 0, timeout 0) busy=0 | rx: crc=0 cut=0 dup=0 | verify 0.65 MB, loi=0
+CSV,2,UP,8000,7382,0,5342,948,0,0,0,0,0,1,0,679937,0
+[   3 s] UP       | 8000 kbps (thuc 7378) drive=0 | goodput   2928 kbps | ok=1466 retry=0 (nack 0, timeout 0) busy=0 | rx: crc=0 cut=0 dup=0 | verify 1.00 MB, loi=0
+CSV,3,UP,8000,7378,0,2928,1466,0,0,0,0,0,1,0,1048583,0
+
+========== PHA 1: KIEM TRA TINH CHINH XAC ==========
+Da gui     : 1048583 byte
+Da nhan    : 1048583 byte (thua sau khi du: 0 byte)
+Byte sai   : 0 (dung noi dung, dung thu tu)
+Thoi gian  : 1.543 s  -> goodput 5435 kbps
+KET QUA    : PASS
+====================================================
+
+[   4 s] UP       | 8000 kbps (thuc 7380) drive=0 | goodput   5164 kbps | ok=2383 retry=0 (nack 0, timeout 0) busy=0 | rx: crc=0 cut=0 dup=0 | verify 1.62 MB, loi=0
+CSV,4,UP,8000,7380,0,5164,2383,0,0,0,0,0,1,0,1699549,0
+[   5 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5452 kbps | ok=3367 retry=0 (nack 0, timeout 0) busy=0 | rx: crc=0 cut=0 dup=0 | verify 2.28 MB, loi=0
+CSV,5,UP,8000,7382,0,5452,3367,0,0,0,0,0,1,0,2386720,0
+W (6073) link: Loi lien tiep -> ha toc do xuong 7000 kbps
+W (6077) link: Loi lien tiep -> ha toc do xuong 6000 kbps
+W (6081) link: Loi lien tiep -> ha toc do xuong 5000 kbps
+W (6086) link: Loi lien tiep -> ha toc do xuong 4500 kbps
+W (6091) link: Loi lien tiep -> ha toc do xuong 4000 kbps
+W (6097) link: Loi lien tiep -> ha toc do xuong 3500 kbps
+W (6104) link: Loi lien tiep -> ha toc do xuong 3000 kbps
+W (6111) link: Loi lien tiep -> ha toc do xuong 2500 kbps
+W (6119) link: Loi lien tiep -> ha toc do xuong 2000 kbps
+W (6129) link: Loi lien tiep -> ha toc do xuong 1500 kbps
+W (6142) link: Loi lien tiep -> ha toc do xuong 1000 kbps
+W (6160) link: Loi lien tiep -> ha toc do xuong 500 kbps
+W (6195) link: Loi lien tiep -> ha toc do xuong 250 kbps
+W (6467) link: Mat ket noi (8 lan loi o toc do thap nhat) -> LINK_DOWN
+[   6 s] DOWN     |  250 kbps (thuc  249) drive=2 | goodput    360 kbps | ok=3427 retry=34 (nack 0, timeout 34) busy=0 | rx: crc=0 cut=0 dup=0 | verify 2.32 MB, loi=0
+CSV,6,DOWN,250,249,2,360,3427,34,0,34,0,13,1,1,2432028,0
+I (7779) link: PING co tra loi -> ket noi phuc hoi, huan luyen lai
+I (8147) link:   drive 0: toi da 8000 kbps
+I (8514) link:   drive 1: toi da 8000 kbps
+I (8882) link:   drive 2: toi da 8000 kbps
+I (9249) link:   drive 3: toi da 8000 kbps
+I (9249) link: Huan luyen xong: drive=0, toi da 8000 kbps -> chon 7000 kbps
+[   9 s] UP       | 7000 kbps (thuc 7042) drive=0 | goodput     29 kbps | ok=3444 retry=34 (nack 0, timeout 34) busy=0 | rx: crc=0 cut=0 dup=0 | verify 2.33 MB, loi=0
+CSV,9,UP,7000,7042,0,29,3444,34,0,34,0,13,1,1,2440220,0
+[  10 s] UP       | 8000 kbps (thuc 7380) drive=0 | goodput   5455 kbps | ok=4385 retry=34 (nack 0, timeout 34) busy=0 | rx: crc=0 cut=0 dup=0 | verify 2.98 MB, loi=0
+CSV,10,UP,8000,7380,0,5455,4385,34,0,34,0,13,2,1,3127835,0
+[  11 s] UP       | 8000 kbps (thuc 7368) drive=0 | goodput   5455 kbps | ok=5355 retry=34 (nack 0, timeout 34) busy=0 | rx: crc=0 cut=0 dup=0 | verify 3.64 MB, loi=0
+CSV,11,UP,8000,7368,0,5455,5355,34,0,34,0,13,2,1,3815454,0
+W (11368) link: Loi lien tiep -> ha toc do xuong 7000 kbps
+W (11371) link: Loi lien tiep -> ha toc do xuong 6000 kbps
+W (11374) link: Loi lien tiep -> ha toc do xuong 5000 kbps
+W (11378) link: Loi lien tiep -> ha toc do xuong 4500 kbps
+W (11381) link: Loi lien tiep -> ha toc do xuong 4000 kbps
+W (11387) link: Loi lien tiep -> ha toc do xuong 3500 kbps
+W (11392) link: Loi lien tiep -> ha toc do xuong 3000 kbps
+W (11398) link: Loi lien tiep -> ha toc do xuong 2500 kbps
+W (11404) link: Loi lien tiep -> ha toc do xuong 2000 kbps
+W (11410) link: Loi lien tiep -> ha toc do xuong 1500 kbps
+W (11418) link: Loi lien tiep -> ha toc do xuong 1000 kbps
+W (11429) link: Loi lien tiep -> ha toc do xuong 500 kbps
+W (11449) link: Loi lien tiep -> ha toc do xuong 250 kbps
+W (11607) link: Mat ket noi (8 lan loi o toc do thap nhat) -> LINK_DOWN
+[  12 s] DOWN     |  250 kbps (thuc  249) drive=2 | goodput    388 kbps | ok=5418 retry=68 (nack 0, timeout 68) busy=0 | rx: crc=0 cut=0 dup=0 | verify 3.69 MB, loi=0
+CSV,12,DOWN,250,249,2,388,5418,68,0,68,0,26,2,2,3864398,0
+I (13020) link: PING co tra loi -> ket noi phuc hoi, huan luyen lai
+I (13388) link:   drive 0: toi da 8000 kbps
+I (13755) link:   drive 1: toi da 8000 kbps
+I (14123) link:   drive 2: toi da 8000 kbps
+I (14490) link:   drive 3: toi da 8000 kbps
+I (14490) link: Huan luyen xong: drive=0, toi da 8000 kbps -> chon 7000 kbps
+[  14 s] UP       | 7000 kbps (thuc 7056) drive=0 | goodput     24 kbps | ok=5435 retry=68 (nack 0, timeout 68) busy=0 | rx: crc=0 cut=0 dup=0 | verify 3.69 MB, loi=0
+CSV,14,UP,7000,7056,0,24,5435,68,0,68,0,26,2,2,3871118,0
+[  15 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5461 kbps | ok=6388 retry=68 (nack 0, timeout 68) busy=0 | rx: crc=0 cut=0 dup=0 | verify 4.35 MB, loi=0
+CSV,15,UP,8000,7383,0,5461,6388,68,0,68,0,26,3,2,4559197,0
+[  16 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5452 kbps | ok=7363 retry=68 (nack 0, timeout 68) busy=0 | rx: crc=0 cut=0 dup=0 | verify 5.00 MB, loi=0
+CSV,16,UP,8000,7381,0,5452,7363,68,0,68,0,26,3,2,5247569,0
+W (16606) link: Loi lien tiep -> ha toc do xuong 7000 kbps
+W (16608) link: Loi lien tiep -> ha toc do xuong 6000 kbps
+W (16610) link: Loi lien tiep -> ha toc do xuong 5000 kbps
+W (16613) link: Loi lien tiep -> ha toc do xuong 4500 kbps
+W (16618) link: Loi lien tiep -> ha toc do xuong 4000 kbps
+W (16623) link: Loi lien tiep -> ha toc do xuong 3500 kbps
+W (16629) link: Loi lien tiep -> ha toc do xuong 3000 kbps
+W (16634) link: Loi lien tiep -> ha toc do xuong 2500 kbps
+W (16640) link: Loi lien tiep -> ha toc do xuong 2000 kbps
+W (16645) link: Loi lien tiep -> ha toc do xuong 1500 kbps
+W (16651) link: Loi lien tiep -> ha toc do xuong 1000 kbps
+W (16657) link: Loi lien tiep -> ha toc do xuong 500 kbps
+W (16665) link: Loi lien tiep -> ha toc do xuong 250 kbps
+W (16723) link: Mat ket noi (8 lan loi o toc do thap nhat) -> LINK_DOWN
+[  17 s] DOWN     |  250 kbps (thuc  249) drive=2 | goodput    365 kbps | ok=7425 retry=102 (nack 0, timeout 102) busy=0 | rx: crc=0 cut=0 dup=0 | verify 5.05 MB, loi=0
+CSV,17,DOWN,250,249,2,365,7425,102,0,102,0,39,3,3,5293636,0
+I (18338) link: PING co tra loi -> ket noi phuc hoi, huan luyen lai
+I (18706) link:   drive 0: toi da 8000 kbps
+I (19073) link:   drive 1: toi da 8000 kbps
+I (19441) link:   drive 2: toi da 8000 kbps
+I (19808) link:   drive 3: toi da 8000 kbps
+I (19808) link: Huan luyen xong: drive=0, toi da 8000 kbps -> chon 7000 kbps
+[  19 s] UP       | 7000 kbps (thuc 7057) drive=0 | goodput     22 kbps | ok=7442 retry=102 (nack 0, timeout 102) busy=0 | rx: crc=0 cut=0 dup=0 | verify 5.05 MB, loi=0
+CSV,19,UP,7000,7057,0,22,7442,102,0,102,0,39,3,3,5299966,0
+[  20 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5454 kbps | ok=8413 retry=102 (nack 0, timeout 102) busy=0 | rx: crc=0 cut=0 dup=0 | verify 5.71 MB, loi=0
+CSV,20,UP,8000,7381,0,5454,8413,102,0,102,0,39,4,3,5988413,0
+[  21 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5441 kbps | ok=9389 retry=102 (nack 0, timeout 102) busy=0 | rx: crc=0 cut=0 dup=0 | verify 6.37 MB, loi=0
+CSV,21,UP,8000,7383,0,5441,9389,102,0,102,0,39,4,3,6674593,0
+W (21929) link: Loi lien tiep -> ha toc do xuong 7000 kbps
+W (21932) link: Loi lien tiep -> ha toc do xuong 6000 kbps
+W (21935) link: Loi lien tiep -> ha toc do xuong 5000 kbps
+W (21938) link: Loi lien tiep -> ha toc do xuong 4500 kbps
+W (21942) link: Loi lien tiep -> ha toc do xuong 4000 kbps
+W (21948) link: Loi lien tiep -> ha toc do xuong 3500 kbps
+W (21953) link: Loi lien tiep -> ha toc do xuong 3000 kbps
+W (21959) link: Loi lien tiep -> ha toc do xuong 2500 kbps
+W (21964) link: Loi lien tiep -> ha toc do xuong 2000 kbps
+W (21971) link: Loi lien tiep -> ha toc do xuong 1500 kbps
+W (21977) link: Loi lien tiep -> ha toc do xuong 1000 kbps
+W (21987) link: Loi lien tiep -> ha toc do xuong 500 kbps
+W (22005) link: Loi lien tiep -> ha toc do xuong 250 kbps
+W (22139) link: Mat ket noi (8 lan loi o toc do thap nhat) -> LINK_DOWN
+[  22 s] DOWN     |  250 kbps (thuc  249) drive=2 | goodput    386 kbps | ok=9455 retry=136 (nack 0, timeout 136) busy=0 | rx: crc=0 cut=0 dup=0 | verify 6.41 MB, loi=0
+CSV,22,DOWN,250,249,2,386,9455,136,0,136,0,52,4,4,6723272,0
+I (23653) link: PING co tra loi -> ket noi phuc hoi, huan luyen lai
+I (24021) link:   drive 0: toi da 8000 kbps
+I (24388) link:   drive 1: toi da 8000 kbps
+I (24756) link:   drive 2: toi da 8000 kbps
+I (25123) link:   drive 3: toi da 8000 kbps
+I (25123) link: Huan luyen xong: drive=0, toi da 8000 kbps -> chon 7000 kbps
+[  24 s] UP       | 7000 kbps (thuc 7057) drive=0 | goodput     23 kbps | ok=9472 retry=136 (nack 0, timeout 136) busy=0 | rx: crc=0 cut=0 dup=0 | verify 6.42 MB, loi=0
+CSV,24,UP,7000,7057,0,23,9472,136,0,136,0,52,4,4,6729903,0
+[  25 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5457 kbps | ok=10433 retry=136 (nack 0, timeout 136) busy=0 | rx: crc=0 cut=0 dup=0 | verify 7.07 MB, loi=0
+CSV,25,UP,8000,7383,0,5457,10433,136,0,136,0,52,5,4,7418105,0
+[  26 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5445 kbps | ok=11409 retry=136 (nack 0, timeout 136) busy=0 | rx: crc=0 cut=0 dup=0 | verify 7.73 MB, loi=0
+CSV,26,UP,8000,7383,0,5445,11409,136,0,136,0,52,5,4,8106138,0
+W (27179) link: Loi lien tiep -> ha toc do xuong 7000 kbps
+W (27184) link: Loi lien tiep -> ha toc do xuong 6000 kbps
+W (27190) link: Loi lien tiep -> ha toc do xuong 5000 kbps
+W (27196) link: Loi lien tiep -> ha toc do xuong 4500 kbps
+W (27201) link: Loi lien tiep -> ha toc do xuong 4000 kbps
+W (27207) link: Loi lien tiep -> ha toc do xuong 3500 kbps
+W (27213) link: Loi lien tiep -> ha toc do xuong 3000 kbps
+W (27220) link: Loi lien tiep -> ha toc do xuong 2500 kbps
+W (27229) link: Loi lien tiep -> ha toc do xuong 2000 kbps
+W (27239) link: Loi lien tiep -> ha toc do xuong 1500 kbps
+W (27251) link: Loi lien tiep -> ha toc do xuong 1000 kbps
+W (27270) link: Loi lien tiep -> ha toc do xuong 500 kbps
+W (27305) link: Loi lien tiep -> ha toc do xuong 250 kbps
+W (27577) link: Mat ket noi (8 lan loi o toc do thap nhat) -> LINK_DOWN
+[  27 s] DOWN     |  250 kbps (thuc  249) drive=2 | goodput     14 kbps | ok=11409 retry=170 (nack 0, timeout 170) busy=0 | rx: crc=0 cut=0 dup=0 | verify 7.73 MB, loi=0
+CSV,27,DOWN,250,249,2,14,11409,170,0,170,0,65,5,5,8107888,0
+I (28889) link: PING co tra loi -> ket noi phuc hoi, huan luyen lai
+I (29257) link:   drive 0: toi da 8000 kbps
+I (29624) link:   drive 1: toi da 8000 kbps
+I (29992) link:   drive 2: toi da 8000 kbps
+I (30359) link:   drive 3: toi da 8000 kbps
+I (30359) link: Huan luyen xong: drive=0, toi da 8000 kbps -> chon 7000 kbps
+[  30 s] UP       | 7000 kbps (thuc 7057) drive=0 | goodput     30 kbps | ok=11426 retry=170 (nack 0, timeout 170) busy=0 | rx: crc=0 cut=0 dup=0 | verify 7.74 MB, loi=0
+CSV,30,UP,7000,7057,0,30,11426,170,0,170,0,65,5,5,8116080,0
+[  31 s] UP       | 8000 kbps (thuc 7378) drive=0 | goodput   5450 kbps | ok=12381 retry=170 (nack 0, timeout 170) busy=0 | rx: crc=0 cut=0 dup=0 | verify 8.40 MB, loi=0
+CSV,31,UP,8000,7378,0,5450,12381,170,0,170,0,65,6,5,8803733,0
+[  32 s] UP       | 8000 kbps (thuc 7380) drive=0 | goodput   5446 kbps | ok=13350 retry=170 (nack 0, timeout 170) busy=0 | rx: crc=0 cut=0 dup=0 | verify 9.05 MB, loi=0
+CSV,32,UP,8000,7380,0,5446,13350,170,0,170,0,65,6,5,9490694,0
+W (32487) link: Loi lien tiep -> ha toc do xuong 7000 kbps
+W (32489) link: Loi lien tiep -> ha toc do xuong 6000 kbps
+W (32492) link: Loi lien tiep -> ha toc do xuong 5000 kbps
+W (32494) link: Loi lien tiep -> ha toc do xuong 4500 kbps
+W (32499) link: Loi lien tiep -> ha toc do xuong 4000 kbps
+W (32505) link: Loi lien tiep -> ha toc do xuong 3500 kbps
+W (32510) link: Loi lien tiep -> ha toc do xuong 3000 kbps
+W (32515) link: Loi lien tiep -> ha toc do xuong 2500 kbps
+W (32521) link: Loi lien tiep -> ha toc do xuong 2000 kbps
+W (32527) link: Loi lien tiep -> ha toc do xuong 1500 kbps
+W (32533) link: Loi lien tiep -> ha toc do xuong 1000 kbps
+W (32540) link: Loi lien tiep -> ha toc do xuong 500 kbps
+W (32553) link: Loi lien tiep -> ha toc do xuong 250 kbps
+W (32649) link: Mat ket noi (8 lan loi o toc do thap nhat) -> LINK_DOWN
+[  33 s] DOWN     |  250 kbps (thuc  249) drive=2 | goodput    422 kbps | ok=13421 retry=204 (nack 0, timeout 204) busy=0 | rx: crc=0 cut=0 dup=0 | verify 9.10 MB, loi=0
+CSV,33,DOWN,250,249,2,422,13421,204,0,204,0,78,6,6,9543923,0
+I (34163) link: PING co tra loi -> ket noi phuc hoi, huan luyen lai
+I (34531) link:   drive 0: toi da 8000 kbps
+I (34898) link:   drive 1: toi da 8000 kbps
+I (35266) link:   drive 2: toi da 8000 kbps
+I (35633) link:   drive 3: toi da 8000 kbps
+I (35633) link: Huan luyen xong: drive=0, toi da 8000 kbps -> chon 7000 kbps
+[  35 s] UP       | 7000 kbps (thuc 7057) drive=0 | goodput     30 kbps | ok=13438 retry=204 (nack 0, timeout 204) busy=0 | rx: crc=0 cut=0 dup=0 | verify 9.11 MB, loi=0
+CSV,35,UP,7000,7057,0,30,13438,204,0,204,0,78,6,6,9552451,0
+[  36 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5445 kbps | ok=14396 retry=204 (nack 0, timeout 204) busy=0 | rx: crc=0 cut=0 dup=0 | verify 9.76 MB, loi=0
+CSV,36,UP,8000,7382,0,5445,14396,204,0,204,0,78,7,6,10238889,0
+[  37 s] UP       | 8000 kbps (thuc 7382) drive=0 | goodput   5450 kbps | ok=15363 retry=204 (nack 0, timeout 204) busy=0 | rx: crc=0 cut=0 dup=0 | verify 10.42 MB, loi=0
+CSV,37,UP,8000,7382,0,5450,15363,204,0,204,0,78,7,6,10926566,0
+W (37761) link: Loi lien tiep -> ha toc do xuong 7000 kbps
+W (37765) link: Loi lien tiep -> ha toc do xuong 6000 kbps
+W (37769) link: Loi lien tiep -> ha toc do xuong 5000 kbps
+W (37774) link: Loi lien tiep -> ha toc do xuong 4500 kbps
+W (37779) link: Loi lien tiep -> ha toc do xuong 4000 kbps
+W (37785) link: Loi lien tiep -> ha toc do xuong 3500 kbps
+W (37792) link: Loi lien tiep -> ha toc do xuong 3000 kbps
+W (37799) link: Loi lien tiep -> ha toc do xuong 2500 kbps
+W (37807) link: Loi lien tiep -> ha toc do xuong 2000 kbps
+W (37817) link: Loi lien tiep -> ha toc do xuong 1500 kbps
+W (37830) link: Loi lien tiep -> ha toc do xuong 1000 kbps
+W (37848) link: Loi lien tiep -> ha toc do xuong 500 kbps
+W (37883) link: Loi lien tiep -> ha toc do xuong 250 kbps
+W (38155) link: Mat ket noi (8 lan loi o toc do thap nhat) -> LINK_DOWN
+[  38 s] DOWN     |  250 kbps (thuc  249) drive=2 | goodput    413 kbps | ok=15433 retry=238 (nack 0, timeout 238) busy=0 | rx: crc=0 cut=0 dup=0 | verify 10.47 MB, loi=0
+CSV,38,DOWN,250,249,2,413,15433,238,0,238,0,91,7,7,10978600,0
+I (39467) link: PING co tra loi -> ket noi phuc hoi, huan luyen lai
+I (39835) link:   drive 0: toi da 8000 kbps
+I (40202) link:   drive 1: toi da 8000 kbps
+I (40570) link:   drive 2: toi da 8000 kbps
+I (40937) link:   drive 3: toi da 8000 kbps
+I (40937) link: Huan luyen xong: drive=0, toi da 8000 kbps -> chon 7000 kbps
+[  40 s] UP       | 7000 kbps (thuc 7047) drive=0 | goodput     29 kbps | ok=15450 retry=238 (nack 0, timeout 238) busy=0 | rx: crc=0 cut=0 dup=0 | verify 10.48 MB, loi=0
+CSV,40,UP,7000,7047,0,29,15450,238,0,238,0,91,7,7,10986792,0
+[  41 s] UP       | 8000 kbps (thuc 7361) drive=0 | goodput   5438 kbps | ok=16415 retry=238 (nack 0, timeout 238) busy=0 | rx: crc=0 cut=0 dup=0 | verify 11.13 MB, loi=0
+CSV,41,UP,8000,7361,0,5438,16415,238,0,238,0,91,8,7,11673666,0
+[  42 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5456 kbps | ok=17381 retry=238 (nack 0, timeout 238) busy=0 | rx: crc=0 cut=0 dup=0 | verify 11.79 MB, loi=0
+CSV,42,UP,8000,7381,0,5456,17381,238,0,238,0,91,8,7,12362947,0
+W (43062) link: Loi lien tiep -> ha toc do xuong 7000 kbps
+W (43064) link: Loi lien tiep -> ha toc do xuong 6000 kbps
+W (43066) link: Loi lien tiep -> ha toc do xuong 5000 kbps
+W (43069) link: Loi lien tiep -> ha toc do xuong 4500 kbps
+W (43074) link: Loi lien tiep -> ha toc do xuong 4000 kbps
+W (43080) link: Loi lien tiep -> ha toc do xuong 3500 kbps
+W (43085) link: Loi lien tiep -> ha toc do xuong 3000 kbps
+W (43090) link: Loi lien tiep -> ha toc do xuong 2500 kbps
+W (43096) link: Loi lien tiep -> ha toc do xuong 2000 kbps
+W (43101) link: Loi lien tiep -> ha toc do xuong 1500 kbps
+W (43107) link: Loi lien tiep -> ha toc do xuong 1000 kbps
+W (43113) link: Loi lien tiep -> ha toc do xuong 500 kbps
+W (43121) link: Loi lien tiep -> ha toc do xuong 250 kbps
+W (43177) link: Mat ket noi (8 lan loi o toc do thap nhat) -> LINK_DOWN
+[  43 s] DOWN     |  250 kbps (thuc  249) drive=2 | goodput    393 kbps | ok=17448 retry=272 (nack 0, timeout 272) busy=0 | rx: crc=0 cut=0 dup=0 | verify 11.84 MB, loi=0
+CSV,43,DOWN,250,249,2,393,17448,272,0,272,0,104,8,8,12412496,0
+I (44792) link: PING co tra loi -> ket noi phuc hoi, huan luyen lai
+I (45160) link:   drive 0: toi da 8000 kbps
+I (45527) link:   drive 1: toi da 8000 kbps
+I (45895) link:   drive 2: toi da 8000 kbps
+I (46262) link:   drive 3: toi da 8000 kbps
+I (46262) link: Huan luyen xong: drive=0, toi da 8000 kbps -> chon 7000 kbps
+[  46 s] UP       | 7000 kbps (thuc 7057) drive=0 | goodput     29 kbps | ok=17465 retry=272 (nack 0, timeout 272) busy=0 | rx: crc=0 cut=0 dup=0 | verify 11.85 MB, loi=0
+CSV,46,UP,7000,7057,0,29,17465,272,0,272,0,104,8,8,12420867,0
+[  47 s] UP       | 8000 kbps (thuc 7383) drive=0 | goodput   5438 kbps | ok=18429 retry=272 (nack 0, timeout 272) busy=0 | rx: crc=0 cut=0 dup=0 | verify 12.50 MB, loi=0
+CSV,47,UP,8000,7383,0,5438,18429,272,0,272,0,104,9,8,13106575,0
+[  48 s] UP       | 8000 kbps (thuc 7381) drive=0 | goodput   5460 kbps | ok=19385 retry=272 (nack 0, timeout 272) busy=0 | rx: crc=0 cut=0 dup=0 | verify 13.16 MB, loi=0
+CSV,48,UP,8000,7381,0,5460,19385,272,0,272,0,104,9,8,13794990,0
